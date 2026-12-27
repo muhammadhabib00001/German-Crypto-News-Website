@@ -2,6 +2,150 @@ import { Article } from '@/types';
 
 export const ARTICLES: Article[] = [
 {
+  "id": "art-1798414001423",
+  "title": "BTC Dominance im Krypto-Markt: Mechanismen, Signalwirkung & Zyklen",
+  "seoTitle": "BTC Dominance erklärt: Marktzyklen, Altseason & Strategien",
+  "metaDescription": "Was bedeutet die BTC Dominance? Erfahren Sie alles über Berechnung, Altcoin-Saisons, Stablecoin-Einfluss und wie Trader die Kennzahl gezielt nutzen können.",
+  "slug": "btc-dominance-krypto-marktanteil-altseason-leitfaden",
+  "category": {
+    "id": "cat-1",
+    "name": "DeFi",
+    "slug": "defi",
+    "description": "Dezentrale Finanzen & Protokolle",
+    "iconName": "Coins"
+  },
+  "tags": [
+    "btc dominance",
+    "Bitcoin",
+    "Krypto-Analyse",
+    "Altseason",
+    "Marktkapitalisierung"
+  ],
+  "focusKeyword": "btc dominance",
+  "secondaryKeywords": [
+    "Altcoin Season",
+    "BTC.D",
+    "Krypto Marktanteil",
+    "Liquiditätsrotation"
+  ],
+  "excerpt": "Die BTC Dominance gibt den prozentualen Anteil von Bitcoin an der gesamten Krypto-Marktkapitalisierung an. Dieser Leitfaden beleuchtet die mathematische Berechnung, zyklische Kapitalrotationen und praktische Portfoliostrategien.",
+  "content": "<p>Die BTC Dominance – im Börsenjargon oft als BTC.D bezeichnet – misst das prozentuale Verhältnis zwischen der Marktkapitalisierung von Bitcoin und dem Gesamtwert aller existierenden Kryptowährungen. Als wichtigster Leitindikator der Kryptoökonomie signalisiert diese Kennzahl fundamentale Kapitalverschiebungen zwischen der Leitwährung Bitcoin, alternativen Token (Altcoins) und Stablecoins.</p><h2>Was ist die BTC Dominance und wie wird sie berechnet?</h2><p>Die Berechnung der BTC Dominance folgt einer einfachen mathematischen Formel: Die aktuelle Marktkapitalisierung von Bitcoin wird durch die aggregierte Marktkapitalisierung des gesamten Kryptomarktes dividiert und anschließend mit einhundert multipliziert. Das Ergebnis stellt den prozentualen Marktanteil dar, den Bitcoin zu einem bestimmten Zeitpunkt im globalen Ökosystem beansprucht.</p><p>In den Anfangsjahren digitaler Vermögenswerte lag dieser Wert nahezu kontinuierlich bei über 95 Prozent, da es schlichtweg an liquiden, technologisch differenzierten Alternativen fehlte. Mit dem Aufkommen von Smart-Contract-Plattformen, dezentralen Finanzprotokollen (DeFi) und tausenden neu emittierten Token begann eine langfristige strukturelle Verwässerung dieser Vormachtstellung. Trotz dieser Diversifizierung bleibt die Bitcoin-Dominanz der zentrale Orientierungspunkt für Investoren, um das makroökonomische Sentiment und das vorherrschende Risikoprofil des Gesamtmarktes zu diagnostizieren.</p><h2>Die Mechanik hinter dem Index: Marktkapitalisierung und Liquiditätsströme</h2><p>Um die Bewegungen der Dominanzquote fundiert zu interpretieren, ist ein Verständnis der Liquiditätskaskaden im Kryptosektor unerlässlich. Kapital fließt im Markt selten gleichmäßig, sondern folgt typischen zyklischen Pfaden:</p><ul><li><strong>Phase 1: Fiat-Einstrom in Bitcoin:</strong> Institutionelle und private Marktteilnehmer bewegen frische Liquidität vorrangig in den etabliertesten Vermögenswert. Bitcoin verzeichnet starke Kursgewinne, während Altcoins stagnieren – die BTC Dominance steigt merklich.</li><li><strong>Phase 2: Umschichtung in Large-Cap-Altcoins:</strong> Verlangsamt sich das Momentum bei Bitcoin, realisieren frühe Anleger Gewinne und rotieren Kapital in liquiditätsstarke Netzwerke wie Ethereum oder etablierte Layer-1-Blockchains. Die Dominanz beginnt abzuflachen.</li><li><strong>Phase 3: Breite Risikobereitschaft (Altseason):</strong> Die Liquidität sickert tiefer in Mid-Cap- und Small-Cap-Protokolle durch. Spekulative Euphorie dominiert, Altcoins erzielen überproportionale Renditen und die Bitcoin-Dominanz fällt rapide auf zyklische Tiefstände.</li><li><strong>Phase 4: Kapitulation und Rückzug in die Qualität:</strong> Setzt eine übergeordnete Marktkorrektur ein, werden hochriskante Altcoins zuerst liquidiert. Kapital fließt panikartig zurück in Bitcoin oder in Fiat-gekoppelte Stablecoins, wodurch die Dominanzquote trotz fallender Nominalpreise schlagartig ansteigen kann.</li></ul><h2>Signalwirkung und Marktphasen im Überblick</h2><p>Ein isolierter Blick auf den Prozentsatz greift zu kurz; erst die synchrone Betrachtung mit der absoluten Preisbewegung von Bitcoin offenbart das tatsächliche Marktregime. Professionelle Analysten nutzen hierfür eine Vier-Quadranten-Matrix:</p><h3>Steigender Bitcoin-Kurs bei steigender Dominanz</h3><p>Dieses Szenario kennzeichnet in der Regel den Beginn eines gesunden, von institutionellen Zuflüssen getriebenen Bullenmarktes. Bitcoin saugt das Gros der Marktliquidität auf. Anleger meiden spekulative Nebenwerte und konzentrieren sich auf das Kern-Asset, was zu einer soliden Fundamentierung des Gesamttrends führt.</p><h3>Steigender Bitcoin-Kurs bei fallender Dominanz</h3><p>Hierbei handelt es sich um das klassische Kennzeichen einer voll entwickelten Altcoin-Saison. Bitcoin konsolidiert auf hohem Niveau oder steigt moderat weiter, während Sekundärmärkte parabolische Gewinne verzeichnen. Das allgemeine Risikobewusstsein sinkt, die Gier im Markt nimmt zu und spekulative Hebelpositionen häufen sich.</p><h3>Fallender Bitcoin-Kurs bei steigender Dominanz</h3><p>Eine Phase des Risikoabbaus (Risk-Off). Bei einsetzenden Verkäufen trennen sich Marktteilnehmer zuerst von ihren volatilsten Beständen. Die Kursverluste bei Altcoins übertreffen jene von Bitcoin um ein Vielfaches. Bitcoin fungiert in diesem Umfeld als relative Absicherung innerhalb des Kryptosektors.</p><h3>Fallender Bitcoin-Kurs bei fallender Dominanz</h3><p>Dieses seltene, aber hochvolatile Szenario deutet auf eine systemische Kapitalflucht hin. Marktteilnehmer verlassen den Krypto-Sektor gänzlich und tauschen sowohl Bitcoin als auch Altcoins direkt gegen Fiatwährungen oder parken Reserven in Stablecoins. Oft signalisiert dies das Platzen einer spekulativen Blase.</p><h2>Der Einfluss von Stablecoins und neuen Token-Ökosystemen</h2><p>Die Interpretation der Kennzahl hat sich über die vergangenen Marktzyklen tiefgreifend verändert. Insbesondere das explosive Wachstum von durch US-Dollar gedeckten Stablecoins verzerrt historische Vergleichswerte erheblich. Da Stablecoins in die Gesamtberechnung der Marktkapitalisierung einfließen, führt eine wachsende Nachfrage nach digitaler Liquidität rein rechnerisch zu einem Rückgang der Bitcoin-Dominanz – selbst wenn kein einziger Satoshi verkauft wurde.</p><p>Aus diesem Grund greifen fortgeschrittene Analysten auf modifizierte Metriken zurück. Eine gängige Methode besteht darin, Stablecoins aus der Gesamtrechnung herauszufiltern oder die sogenannte Bitcoin-vs-Altcoin-Quote direkt zu betrachten. Ebenso muss berücksichtigt werden, dass durch kontinuierliche Token-Freischaltungen (Vesting) und neue Projekte die aggregierte Krypto-Marktkapitalisierung künstlich aufgebläht wird, was einen strukturellen Abwärtsdruck auf die rein rechnerische Dominanz ausübt.</p><h2>BTC Dominance im Trading und Portfoliomanagement gezielt anwenden</h2><p>Für strategische Investoren dient die Dominanz als systematischer Taktgeber zur Portfolio-Reallokation. Wer antizyklisch agiert, analysiert langfristige Unterstützungs- und Widerstandszonen im TradingView-Chart BTC.D.</p><p>Erreicht die Dominanz historisch markante Widerstandsbereiche und zeigt Erschöpfungsanzeichen, kann dies ein Signal sein, gezielt Engagements in vielversprechenden Altcoin-Sektoren aufzubauen. Umgekehrt gilt: Prallt die Dominanz von signifikanten Tiefstwerten nach oben ab, empfiehlt sich eine Umschichtung von riskanten Nebenwerten zurück in Bitcoin, um das Portfoliorisiko vor drohenden Marktverwerfungen zu reduzieren.</p><h2>Fazit: Ein unverzichtbarer Kompass für Marktteilnehmer</h2><p>Die BTC Dominance bleibt trotz aller strukturellen Marktveränderungen das wirksamste Makro-Barometer für digitale Vermögenswerte. Sie beantwortet Investoren die fundamentale Frage, wo sich die Liquidität im aktuellen Marktumfeld ballt und welche Risikobereitschaft dominiert. Wer die Wechselwirkungen zwischen Bitcoin-Kurs, Dominanzquote und Kapitalrotation präzise versteht, erhält ein unverzichtbares Werkzeug für überlegenes Risikomanagement und vorausschauende Portfolioentscheidungen.</p>",
+  "toc": [
+    {
+      "id": "was-ist-die-btc-dominance-und-wie-wird-sie-berechnet",
+      "text": "Was ist die BTC Dominance und wie wird sie berechnet?",
+      "level": 2
+    },
+    {
+      "id": "die-mechanik-hinter-dem-index-marktkapitalisierung-und-liquiditaetsstroeme",
+      "text": "Die Mechanik hinter dem Index: Marktkapitalisierung und Liquiditätsströme",
+      "level": 2
+    },
+    {
+      "id": "signalwirkung-und-marktphasen-im-ueberblick",
+      "text": "Signalwirkung und Marktphasen im Überblick",
+      "level": 2
+    },
+    {
+      "id": "steigender-bitcoin-kurs-bei-steigender-dominanz",
+      "text": "Steigender Bitcoin-Kurs bei steigender Dominanz",
+      "level": 3
+    },
+    {
+      "id": "steigender-bitcoin-kurs-bei-fallender-dominanz",
+      "text": "Steigender Bitcoin-Kurs bei fallender Dominanz",
+      "level": 3
+    },
+    {
+      "id": "fallender-bitcoin-kurs-bei-steigender-dominanz",
+      "text": "Fallender Bitcoin-Kurs bei steigender Dominanz",
+      "level": 3
+    },
+    {
+      "id": "fallender-bitcoin-kurs-bei-fallender-dominanz",
+      "text": "Fallender Bitcoin-Kurs bei fallender Dominanz",
+      "level": 3
+    },
+    {
+      "id": "der-einfluss-von-stablecoins-und-neuen-token-oekosystemen",
+      "text": "Der Einfluss von Stablecoins und neuen Token-Ökosystemen",
+      "level": 2
+    },
+    {
+      "id": "btc-dominance-im-trading-und-portfoliomanagement-gezielt-anwenden",
+      "text": "BTC Dominance im Trading und Portfoliomanagement gezielt anwenden",
+      "level": 2
+    },
+    {
+      "id": "fazit-ein-unverzichtbarer-kompass-fuer-marktteilnehmer",
+      "text": "Fazit: Ein unverzichtbarer Kompass für Marktteilnehmer",
+      "level": 2
+    }
+  ],
+  "publishedAt": "2026-12-27T23:26:42.133Z",
+  "updatedAt": "2026-12-27T23:26:42.133Z",
+  "readTimeMinutes": 10,
+  "author": {
+    "id": "florian-becker",
+    "name": "Stefan Krumm",
+    "slug": "florian-becker",
+    "role": "Senior Crypto Analyst",
+    "bio": "Spezialist für Finanzmärkte, Blockchain-Technologie und Krypto-Asset-Bewertung.",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=300",
+    "email": "s.krumm@kryptopulse.de",
+    "credentials": [
+      "M.Sc. Finance",
+      "Certified Financial Analyst"
+    ]
+  },
+  "featuredImage": {
+    "url": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDY0MTEyfDB8MXxzZWFyY2h8MXx8YnRjJTIwZG9taW5hbmNlfGVufDB8MHx8fDE3OTg0MTQwMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "alt": "btc dominance",
+    "title": "btc dominance",
+    "caption": "Analyse & Trends zu btc dominance",
+    "width": 1200,
+    "height": 630
+  },
+  "isFeatured": true,
+  "isTrending": true,
+  "isBreaking": false,
+  "canonicalUrl": "https://german-crypto-news-website.vercel.app/defi/btc-dominance-krypto-marktanteil-altseason-leitfaden",
+  "faqs": [
+    {
+      "question": "Was sagt die BTC Dominance genau aus?",
+      "answer": "Sie gibt an, wie viel Prozent des im gesamten Kryptomarkt gebundenen Kapitals auf Bitcoin entfallen. Ein hoher Wert zeigt an, dass Kapital bevorzugt in Bitcoin statt in Altcoins fließt."
+    },
+    {
+      "question": "Ab welchem Wert spricht man von einer Altcoin Season?",
+      "answer": "Es gibt keinen starren Schwellenwert. Ein starker, dynamischer Rückgang der BTC Dominance über mehrere Wochen hinweg – oft unter 40 bis 50 Prozent, begleitet von steigenden Kursen bei Large-Caps – signalisiert historisch eine Altcoin-Saison."
+    },
+    {
+      "question": "Warum sinkt die BTC Dominance langfristig tendenziell?",
+      "answer": "Durch die kontinuierliche Entstehung neuer Krypto-Protokolle, Smart-Contract-Netzwerke und vor allem durch das massive Wachstum dollarbasierter Stablecoins wird die Marktkapitalisierung breiter gestreut."
+    },
+    {
+      "question": "Wie können Trader die Kennzahl BTC.D analysieren?",
+      "answer": "Auf Analyseplattformen wie TradingView lässt sich der Ticker BTC.D charttechnisch betrachten. Technische Indikatoren, Trendlinien sowie Unterstützungs- und Widerstandszonen helfen dabei, mögliche Trendwenden der Kapitalrotation zu identifizieren."
+    },
+    {
+      "question": "Bedeutet eine fallende BTC Dominance immer fallende Bitcoin-Preise?",
+      "answer": "Nein. Wenn der Bitcoin-Kurs moderat steigt oder seitwärts verläuft, Altcoins im gleichen Zeitraum jedoch prozentual viel stärker zulegen, fällt die Dominanz trotz eines stabilen oder steigenden Bitcoin-Preises."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CoinMarketCap Cryptos Global Charts",
+      "url": "https://coinmarketcap.com/charts/",
+      "publisher": "CoinMarketCap"
+    },
+    {
+      "title": "TradingView Bitcoin Dominance Index (BTC.D)",
+      "url": "https://www.tradingview.com/symbols/CRYPTOCAP-BTC.D/",
+      "publisher": "TradingView"
+    }
+  ]
+},
+{
   "id": "art-1798327079246",
   "title": "i/c/o erklärt: Funktionsweise, Token-Sales und Regulierung von Initial Coin Offerings",
   "seoTitle": "i/c/o im Krypto-Sektor: Token-Sales, Risiken & Regulierung",
